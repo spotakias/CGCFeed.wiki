@@ -1,1 +1,1 @@
-Welcome to the CGCFeed wiki! v0.01
+Welcome to the CGCFeed wiki! v0.02
